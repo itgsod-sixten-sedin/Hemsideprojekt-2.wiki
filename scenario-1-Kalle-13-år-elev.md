@@ -1,0 +1,1 @@
+Kalle är en 13 årig elev på skolan som skolkar väldigt mycket och det på verkar hans betyg, hans föräldrar har svårt ha koll på om han är i skolan eller inte de vill därför ha en hemsida där de kan se hans schema.
