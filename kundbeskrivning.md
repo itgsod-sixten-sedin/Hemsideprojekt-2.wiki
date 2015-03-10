@@ -1,0 +1,1 @@
+Min kund är en grundskola, de vill ha en hemsida för deras skola för att föräldrar och elever lättare ska kunna hitta information om skolan, de vill kunna se scheman,viktiga datum, nästa utvecklingssamtal och vad det kommer vara för skollunch under hela terminen.
